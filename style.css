@@ -1,5 +1,6 @@
 body{
     margin:0;
+    padding:0;
     display:flex;
     flex-direction: column;
     align-items: center;
@@ -24,8 +25,12 @@ button:active{
     background-color: rgb(139, 203, 255);
     box-shadow: 3px 3px 5px rgb(48, 162, 255);
 }
-#choices{
+.choices{
     font-weight: bold;
+    display: flex;
+    gap:20px;
+    flex-wrap: wrap;
+    justify-content: center;
 }
 .Display{
     font-family: Verdana, Geneva, Tahoma, sans-serif;
