@@ -1,0 +1,53 @@
+body{
+    margin:0;
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+}
+h2{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 3em;
+    font-weight: bold;
+}
+button{
+    font-size: 6rem;
+    border:none;
+    border-radius: 1em;
+    margin:10px;
+    background-color: rgb(48, 162, 255);
+}
+button:hover{
+    background-color: rgb(96, 183, 255);
+    box-shadow: 3px 3px 5px rgb(48, 162, 255);
+}
+button:active{
+    background-color: rgb(139, 203, 255);
+    box-shadow: 3px 3px 5px rgb(48, 162, 255);
+}
+#choices{
+    font-weight: bold;
+}
+.Display{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 2em;
+    font-weight: 600;
+    margin:10px;
+}
+#result{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 4em;
+    font-weight: bold;
+    margin-top: 25px;
+}
+.green , #playerScoreDisplay{
+    color: rgb(134, 221, 3);
+}
+.red, #computerScoreDisplay{
+    color:rgb(225, 45, 13);
+}
+.scoreDisplay{
+    font-size: 2rem;
+    margin-top: 15px;
+    font-style: normal;
+    font-weight: 600;
+}
